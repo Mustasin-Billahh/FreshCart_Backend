@@ -19,7 +19,7 @@ app.use(cors());
 app.use("/api/products", productRoutes);
 app.use("/api/orders", orderRoutes);
 
-app.get("/", (req, res) => {
+app.get("/api", (req, res) => {
   res.send("FreshCart API is running...");
 });
 
